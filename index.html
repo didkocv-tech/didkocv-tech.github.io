@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080d18">
+  <meta name="description" content="First60 — образователна игра за първа помощ. Всяка секунда е важна.">
+  <title>First60 — Всяка секунда е важна</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="ambient ambient-three"></div>
+
+  <header class="topbar glass">
+    <a class="brand" href="#home" aria-label="First60 начало">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg></span>
+      <span>FIRST<span class="brand-accent">60</span></span>
+    </a>
+    <button class="menu-toggle" aria-label="Отвори меню" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#about">За играта</a>
+      <a href="#levels">Нива</a>
+      <a href="#mission">Мисия</a>
+      <a class="nav-cta" href="#levels">Разгледай нивата <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> ОБРАЗОВАТЕЛНА ИГРА ЗА ПЪРВА ПОМОЩ</div>
+        <h1>Всяка секунда<br>е <span class="gradient-text">важна.</span></h1>
+        <p class="hero-description">Четири различни места. Неочаквани ситуации. Възможност да научиш как да реагираш, когато някой има нужда от помощ.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#levels">Открий нивата <span>→</span></a>
+          <a class="button button-quiet" href="#about"><span class="play-icon">▶</span> Научи повече</a>
+        </div>
+        <div class="hero-footnote"><span class="tiny-shield">✚</span> Научи. Разпознай. Реагирай.</div>
+      </div>
+      <div class="hero-visual">
+        <div class="orbit orbit-large"></div>
+        <div class="orbit orbit-small"></div>
+        <div class="hero-glass glass">
+          <div class="hero-card-top"><span class="live-label"><i></i> FIRST AID AWARENESS</span><span class="card-menu">•••</span></div>
+          <div class="medical-symbol"><span></span><b></b></div>
+          <div class="hero-card-bottom">
+            <div><small>ТВОЯТА МИСИЯ</small><strong>Бъди готов да помогнеш.</strong></div>
+            <span class="arrow-circle">↗</span>
+          </div>
+        </div>
+        <div class="floating-chip chip-top glass"><span class="chip-icon">✚</span><span><b>Първа помощ</b><small>Знания, които имат значение</small></span></div>
+        <div class="floating-chip chip-bottom glass"><span class="chip-icon chip-icon-alt">◷</span><span><b>Всяка секунда</b><small>Може да има значение</small></span></div>
+      </div>
+    </section>
+
+    <section class="stats section-wrap" aria-label="Информация за играта">
+      <div class="stat glass"><strong>04</strong><span>УНИКАЛНИ НИВА</span></div>
+      <div class="stat glass"><strong>∞</strong><span>ВЪЗМОЖНОСТИ ДА НАУЧИШ</span></div>
+      <div class="stat glass"><strong>01</strong><span>ВАЖНА МИСИЯ</span></div>
+    </section>
+
+    <section class="section-wrap about-section" id="about">
+      <div class="section-heading">
+        <span class="eyebrow">ЗА FIRST60</span>
+        <h2>Знания за реалния свят.<br><span class="muted-gradient">Умения за цял живот.</span></h2>
+      </div>
+      <div class="about-panel glass">
+        <div class="about-icon">✚</div>
+        <div>
+          <h3>Какво представлява First60?</h3>
+          <p>First60 е образователна игра, посветена на първата помощ. Чрез ситуации в познати среди играчите се запознават с важни принципи за разпознаване на спешни случаи и отговорна реакция.</p>
+        </div>
+        <div class="about-decoration">60</div>
+      </div>
+    </section>
+
+    <section class="section-wrap levels-section" id="levels">
+      <div class="section-heading heading-row">
+        <div><span class="eyebrow">ИЗБЕРИ СВОЯТА СРЕДА</span><h2>Четири места.<br><span class="muted-gradient">Една важна мисия.</span></h2></div>
+        <p>Всяко ниво те отвежда в различна среда, където те очакват ситуации, свързани с първата помощ.</p>
+      </div>
+      <div class="level-grid">
+        <article class="level-card glass level-beach">
+          <div class="level-art art-beach"><span class="sun"></span><span class="wave wave-one"></span><span class="wave wave-two"></span><span class="palm">♧</span></div>
+          <div class="level-info"><div class="level-meta"><span>НИВО 01</span><span>01 / 04</span></div><h3>Плаж</h3><p>Спешни ситуации край морето.</p><span class="level-arrow">↗</span></div>
+        </article>
+        <article class="level-card glass level-class">
+          <div class="level-art art-class"><span class="board"></span><span class="desk desk-one"></span><span class="desk desk-two"></span><span class="chalk">＋</span></div>
+          <div class="level-info"><div class="level-meta"><span>НИВО 02</span><span>02 / 04</span></div><h3>Класна стая</h3><p>Реакция в училищна среда.</p><span class="level-arrow">↗</span></div>
+        </article>
+        <article class="level-card glass level-city">
+          <div class="level-art art-city"><span class="building b-one"></span><span class="building b-two"></span><span class="building b-three"></span><span class="road"></span></div>
+          <div class="level-info"><div class="level-meta"><span>НИВО 03</span><span>03 / 04</span></div><h3>Град</h3><p>Неочаквани градски ситуации.</p><span class="level-arrow">↗</span></div>
+        </article>
+        <article class="level-card glass level-park">
+          <div class="level-art art-park"><span class="tree tree-one"></span><span class="tree tree-two"></span><span class="bench"></span><span class="park-sun"></span></div>
+          <div class="level-info"><div class="level-meta"><span>НИВО 04</span><span>04 / 04</span></div><h3>Парк</h3><p>Ситуации на открито.</p><span class="level-arrow">↗</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap mission-section" id="mission">
+      <div class="mission-panel glass">
+        <div class="mission-content"><span class="eyebrow">МИСИЯТА НА FIRST60</span><h2>Подготвеността<br>започва с <span class="gradient-text">знание.</span></h2><p>Първата помощ започва с това да разпознаеш, че някой има нужда от помощ, и да потърсиш правилната подкрепа.</p><a class="button button-primary" href="#levels">Разгледай четирите нива <span>→</span></a></div>
+        <div class="mission-emblem"><div class="emblem-ring"><span>✚</span></div><small>BE READY<br>BE AWARE</small></div>
+      </div>
+    </section>
+
+    <section class="section-wrap disclaimer glass">
+      <span class="disclaimer-icon">i</span>
+      <p><b>Важно:</b> First60 е образователна игра и не замества професионално обучение по първа помощ или медицински съвет. При реална спешна ситуация се обадете на <b>112</b> и следвайте инструкциите на оператора.</p>
+    </section>
+  </main>
+
+  <footer class="footer section-wrap">
+    <a class="brand" href="#home"><span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg></span><span>FIRST<span class="brand-accent">60</span></span></a>
+    <span>© <span id="year"></span> First60. Всички права запазени.</span>
+    <a href="#home" class="back-top">Обратно нагоре ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
